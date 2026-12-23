@@ -16,4 +16,4 @@ Add job applications to your own product.
 
 <br>
 
-[Website](https://tsenta.com) &nbsp;&nbsp;&nbsp; [openjobs.sh](https://openjobs.sh) &nbsp;&nbsp;&nbsp; [Docs](https://docs.tsenta.com) &nbsp;&nbsp;&nbsp; [API](https://tsenta.com/developers)
+[Website](https://tsenta.com) &nbsp;&nbsp;&nbsp; [Docs](https://docs.tsenta.com) &nbsp;&nbsp;&nbsp; [API](https://tsenta.com/developers)
