@@ -7,9 +7,6 @@ Tsenta is an AI agent that finds jobs that fit you and applies to them. Here are
 **[OpenJobs](https://github.com/tsenta/openjobs)**<br>
 Job search, matching and tracking for you and your AI agent. Open source, on your own computer.
 
-**[MCP server](https://github.com/tsenta/tsenta-mcp)**<br>
-Find jobs and apply from Claude, ChatGPT, Cursor and other assistants.
-
 **SDKs for [TypeScript](https://github.com/tsenta/tsenta-typescript), [Python](https://github.com/tsenta/tsenta-python) and [Go](https://github.com/tsenta/tsenta-go)**<br>
 Add job applications to your own product.
 
