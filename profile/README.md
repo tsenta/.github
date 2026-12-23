@@ -2,14 +2,18 @@
 
 <br>
 
-Tsenta is an AI agent that finds jobs that fit you and applies to them. Here are the tools you can run and build with.
+Tsenta is an AI agent that finds jobs that fit you and applies to them. Here are tools you can run and build with.
 
-**[OpenJobs](https://github.com/tsenta/openjobs)**<br>
+### [OpenJobs](https://github.com/tsenta/openjobs)
+
 Job search, matching and tracking for you and your AI agent. Open source, on your own computer.
 
-**SDKs for [TypeScript](https://github.com/tsenta/tsenta-typescript), [Python](https://github.com/tsenta/tsenta-python) and [Go](https://github.com/tsenta/tsenta-go)**<br>
+### SDKs
+
 Add job applications to your own product.
+
+<a href="https://github.com/tsenta/tsenta-typescript"><img src="https://raw.githubusercontent.com/tsenta/.github/main/profile/assets/sdk-typescript.png" alt="TypeScript SDK" height="36"></a>&nbsp;&nbsp;<a href="https://github.com/tsenta/tsenta-python"><img src="https://raw.githubusercontent.com/tsenta/.github/main/profile/assets/sdk-python.png" alt="Python SDK" height="36"></a>&nbsp;&nbsp;<a href="https://github.com/tsenta/tsenta-go"><img src="https://raw.githubusercontent.com/tsenta/.github/main/profile/assets/sdk-go.png" alt="Go SDK" height="36"></a>
 
 <br>
 
-[tsenta.com](https://tsenta.com) &nbsp;·&nbsp; [openjobs.sh](https://openjobs.sh) &nbsp;·&nbsp; [Docs](https://docs.tsenta.com) &nbsp;·&nbsp; [API](https://tsenta.com/developers) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/company/tsenta)
+[Website](https://tsenta.com) &nbsp;&nbsp;&nbsp; [openjobs.sh](https://openjobs.sh) &nbsp;&nbsp;&nbsp; [Docs](https://docs.tsenta.com) &nbsp;&nbsp;&nbsp; [API](https://tsenta.com/developers)
