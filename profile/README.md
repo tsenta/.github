@@ -1,4 +1,4 @@
-<a href="https://tsenta.com"><img src="https://raw.githubusercontent.com/tsenta/.github/main/profile/assets/banner.png" alt="Tsenta. Apply to every job that fits you." width="100%"></a>
+<a href="https://tsenta.com"><img src="https://raw.githubusercontent.com/tsenta/.github/main/profile/assets/banner-light.webp" alt="Tsenta. An agent to get you hired." width="100%"></a>
 
 <br>
 
